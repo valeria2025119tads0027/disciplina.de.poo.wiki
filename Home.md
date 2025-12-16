@@ -10,6 +10,8 @@ A diferença é que quando só declaramos int numero[5]; por exemplo, só e cria
 
 3. Explique o que significa índice e qual o intervalo válido para um valor int notas[10];
 
+O índice é o número da posição dentro do vetor onde queremos guardar ou pegar alguma valor, funcionando como um endereço que diz "quero acessar o elemento dessa tal posiçao". No caso de int notas[10], o índice válido vai de 0 a 9, totalizando 10 posições, porque na programação a contagem sempre começa do 0 e não do 1. Então a primeira nota etsá em notas[0] e a ultima nota, que é a décima, está em notas[9].
+
 4. Crie um programa que:
    Possua um vetor de 5 números inteiros
    Peça ao usuário para digitar os valores
@@ -32,7 +34,7 @@ A diferença é que quando só declaramos int numero[5]; por exemplo, só e cria
     O programa deve:
     Ler os nomes
     Perguntar um nome a ser buscado
-    Informar se ele existe no veto
+    Informar se ele existe no vetor
 
 
 
