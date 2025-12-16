@@ -6,6 +6,8 @@ Um vetor em C++ é uma estrutura que armazena varios dados do mesmo tipo em sequ
 
 2. Qual a diferença entre declarar um vetor com valor fixo e iniciáliza-lo com valores específicos?
 
+A diferença é que quando só declaramos int numero[5]; por exemplo, só e criado os espacos vazios, mas eles ficam com valores aleatórios dentro. Quando se inicializa, int numero[5] = {10, 20, 30, 40, 50}; por exemplo, voce já cria e coloca os valores que quer.
+
 3. Explique o que significa índice e qual o intervalo válido para um valor int notas[10];
 
 4. Crie um programa que:
