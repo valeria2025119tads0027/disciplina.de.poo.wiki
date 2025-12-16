@@ -1,6 +1,7 @@
 ATIVIDADE DE PROGRAMAÇÃO ORIENTADA A OBJETOS
 
 1. O que é um vetor em C++? Explique com suas palavras.
+
 Um vetor em C++ é uma estrutura que armazena varios dados do mesmo tipo em sequencia na memória, como uma lista enumerada. Cada elemento é acessado pela sua posição, que chamamos de índice, começando pelo 0.
 
 2. Qual a diferença entre declarar um vetor com valor fixo e iniciáliza-lo com valores específicos?
